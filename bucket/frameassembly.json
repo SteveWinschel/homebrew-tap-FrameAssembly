@@ -1,17 +1,17 @@
 {
-  "version": "3.5.0",
+  "version": "3.5.2",
   "description": "Compile .frasm network traffic code into .pcap/.pcapng captures and reverse captures back to .frasm across 206 L2-L7 protocols",
   "homepage": "https://github.com/SteveWinschel/FrameAssembly",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/SteveWinschel/FrameAssembly/releases/download/v3.5.0/frameassembly-windows-x64.zip",
-      "hash": "c4988556beb9b30eb2e3cb734ba33e9d616fa745d79fad5210a89635d8753e25",
+      "url": "https://github.com/SteveWinschel/FrameAssembly/releases/download/v3.5.2/frameassembly-windows-x64.zip",
+      "hash": "4e30a7f91aa2f9f7a39d3640ff6fa64f1a7463b38961c24bc8c93ba57711e7fa",
       "extract_dir": "frameassembly-windows-x64"
     },
     "arm64": {
-      "url": "https://github.com/SteveWinschel/FrameAssembly/releases/download/v3.5.0/frameassembly-windows-arm64.zip",
-      "hash": "af49837540858eebbbdbed087f80d1dd99ee09352661346741a53f1a603d01b1",
+      "url": "https://github.com/SteveWinschel/FrameAssembly/releases/download/v3.5.2/frameassembly-windows-arm64.zip",
+      "hash": "b8ab1a0e148a92083a0b8edbcd47c4d48b78f21d446aa76a8fd70a1d7909503b",
       "extract_dir": "frameassembly-windows-arm64"
     }
   },
