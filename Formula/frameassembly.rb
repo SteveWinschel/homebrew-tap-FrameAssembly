@@ -1,26 +1,26 @@
 class Frameassembly < Formula
   desc "Compile .frasm network traffic code to .pcap/.pcapng and reverse captures"
   homepage "https://frameassembly-lang.dev/"
-  version "3.7.0"
+  version "3.8.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/SteveWinschel/FrameAssembly/releases/download/v3.7.0/frameassembly-macos-arm64.tar.gz"
-      sha256 "8f7543856597a07f0d7b91e1eaaac3781aafb7184ae87dff94d613c6f56499b5"
+      url "https://github.com/SteveWinschel/FrameAssembly/releases/download/v3.8.0/frameassembly-macos-arm64.tar.gz"
+      sha256 "ae73b04f643b6e19b6c2c555a00e87d948a32576e1cb555a88bd3d82330cb53a"
     else
-      url "https://github.com/SteveWinschel/FrameAssembly/releases/download/v3.7.0/frameassembly-macos-x64.tar.gz"
-      sha256 "966e0ff2462fcf7ec8094f38e484442f919f67877647022fb4c63e1643477c0f"
+      url "https://github.com/SteveWinschel/FrameAssembly/releases/download/v3.8.0/frameassembly-macos-x64.tar.gz"
+      sha256 "ebc37e240fe6dd0c26e6148524a2fab8e9fa4fd5c477e6d7e593be9a49391af0"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/SteveWinschel/FrameAssembly/releases/download/v3.7.0/frameassembly-linux-arm64.tar.gz"
-      sha256 "aad652b7eab11c7a4c23fcf5daa550afe7f04f9596ef8fde5a0e4996d8ddcc46"
+      url "https://github.com/SteveWinschel/FrameAssembly/releases/download/v3.8.0/frameassembly-linux-arm64.tar.gz"
+      sha256 "96a4203fb5a41e056d7ffc29ccfe15e58204d55e301bf407b8ec16cc0d13d01a"
     else
-      url "https://github.com/SteveWinschel/FrameAssembly/releases/download/v3.7.0/frameassembly-linux-x64.tar.gz"
-      sha256 "49b4d262ac9183204614fefb5ab12f433f83ed2a020c1b53e267e66f264b15f5"
+      url "https://github.com/SteveWinschel/FrameAssembly/releases/download/v3.8.0/frameassembly-linux-x64.tar.gz"
+      sha256 "96eda4aa923af9fefe0731850e4360444a07ec328a3ece221b9c0dbc090d6574"
     end
   end
 
@@ -36,6 +36,6 @@ class Frameassembly < Formula
   end
 
   test do
-    assert_match "frameassembly 3.7.0", shell_output("#{bin}/frameassembly version")
+    assert_match "frameassembly 3.8.0", shell_output("#{bin}/frameassembly version")
   end
 end
